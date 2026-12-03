@@ -4,7 +4,7 @@
 
 | 文件 | SHA-256 | 字节 |
 |---|---|---|
-| ./README.md | `d1624f9bf6ec4a027828dc6333b9ee59220e76f1814cf84744328c09053aab95` | 6424 |
+| ./README.md | `86b5a48618e4991630fd338b5c57577f019fe71960a2a657a10a1ac8dc23baeb` | 7946 |
 | ./VERSION | `d2d31534641da01801512a3ec793bc8d57132d4cefa19a5fb503e8995f39eb8f` | 6 |
 | ./after-restore.png | `fb9fec42a8e35c82e97a7d9cfa194cc80bebf58a98c9fc2dfd6bd947b13708ac` | 159022 |
 | ./assets/awesun_16.8.0.34767_amd64.deb | `a3e50195d2d63b028432cc1bcd53b97ec7bf1daf634ebfadc3ad211d010c3ca8` | 55512540 |
